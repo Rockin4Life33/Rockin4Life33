@@ -44,9 +44,9 @@
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=Rockin4Life33&theme=chartreuse-dark&hide_border=false)
 
-## 🏆 &nbsp;Achievements
+## 🏆 &nbsp;GitHub Trophies
 
-![GitHub achievements](./metrics.achievements.svg)
+![GitHub trophies](https://github-trophies.vercel.app/?username=Rockin4Life33&theme=onestar&no-frame=false&no-bg=false&margin-w=12&margin-h=12)
 
 ---
 

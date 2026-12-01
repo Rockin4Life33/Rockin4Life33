@@ -163,9 +163,11 @@ w("![GitHub metrics](./metrics.svg)")
 w("")
 w("![GitHub streak](https://streak-stats.demolab.com/?user=Rockin4Life33&theme=chartreuse-dark&hide_border=false)")
 w("")
-w("## 🏆 &nbsp;Achievements")
+w("## 🏆 &nbsp;GitHub Trophies")
 w("")
-w("![GitHub achievements](./metrics.achievements.svg)")
+# Third-party host (public data only). lowlighter/metrics' achievements plugin is broken upstream
+# (lowlighter/metrics#1706) - switch back to it once a fix is released.
+w("![GitHub trophies](https://github-trophies.vercel.app/?username=Rockin4Life33&theme=onestar&no-frame=false&no-bg=false&margin-w=12&margin-h=12)")
 w("")
 w("---")
 w("")

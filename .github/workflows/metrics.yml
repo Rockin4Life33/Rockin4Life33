@@ -1,4 +1,4 @@
-# Generates the stats + achievements SVGs embedded in README.md.
+# Generates the stats SVG (metrics.svg) embedded in README.md.
 # Requires a repo secret METRICS_TOKEN: a classic PAT with `repo`, `read:user`, `read:org`
 # (authorize it for SSO orgs so private org repos count toward languages).
 name: Metrics
@@ -38,14 +38,3 @@ jobs:
           plugin_languages_limit: 8
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-
-      - name: Achievements
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.achievements.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: Rockin4Life33
-          base: ""
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: B
