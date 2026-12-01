@@ -30,6 +30,7 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Rockin4Life33
           base: header, activity, community, repositories
+          repositories_affiliations: owner, collaborator # include work repos you push to
           config_octicon: yes
           plugin_languages: yes
           plugin_languages_sections: most-used
